@@ -8,8 +8,8 @@
 
 ### [lnp7.2_supervisord_dockerfile]()
 
-* [如何操作nginx]()
+* [常用nginx命令]()
 
-* [如何操作php]()
+* [常用php命令]()
 
-* [xhprof使用]()
+* [如何通过xhprof分析性能]()
