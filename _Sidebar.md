@@ -6,6 +6,10 @@
 
 * [lnp5.6_supervisord_dockerfile]()
 
-* [lnp7.2_supervisord_dockerfile]()
+### [lnp7.2_supervisord_dockerfile]()
 
+* [如何操作nginx]()
 
+* [如何操作php]()
+
+* [xhprof使用]()
