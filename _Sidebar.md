@@ -7,3 +7,6 @@
 * [lnp5.6_supervisord_dockerfile]()
 
 * [lnp7.2_supervisord_dockerfile]()
+
+
+## [lnmp7.2_shell-supervisord_dockerfile]()
