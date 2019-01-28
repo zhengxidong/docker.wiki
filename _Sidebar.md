@@ -8,7 +8,7 @@
 
 ### [lnp7.2_supervisord_dockerfile]()
 
-* [常用nginx命令]()
+* [常用nginx命令](https://github.com/zhengxidong/docker-dev/wiki/%E5%B8%B8%E7%94%A8nginx%E5%91%BD%E4%BB%A4)
 
 * [常用php命令]()
 
