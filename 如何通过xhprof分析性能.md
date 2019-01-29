@@ -46,4 +46,4 @@
 
 * 分析结果目录
 
-> /tmp/xhprof
+  > /tmp/xhprof
