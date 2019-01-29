@@ -14,7 +14,7 @@
 
   $instance = new XHProfRuns_Default();
   $run_id = $instance->save_run($xhprof_data, "xhprof");
-
+  //此处ip地址及端口根据自身进行更改
   echo 'http://192.168.31.135:8080/xhprof_html/index.php?run=' . $runId . '&source=xhprof';
   ```
 
