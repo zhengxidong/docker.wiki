@@ -22,7 +22,7 @@
 
 * 更优雅的方式如下
 
-  新建一个`xhprof.inc.php`文件，写入以下
+  在/usr/local/php/lib/php/xhprof_lib目录下，新建一个`xhprof.inc.php`文件，写入以下
 
   ```
   xhprof_enable(XHPROF_FLAGS_MEMORY | XHPROF_FLAGS_CPU);
@@ -40,7 +40,7 @@
   ```
   * 利用PHP的自动加载功能,在执行代码前注入此文件,编辑`php.ini`
   ```
-  auto_prepend_file = /var/www/xhprof/xhprof.inc.php
+  auto_prepend_file = /usr/local/php/lib/php/xhprof_lib/xhprof.inc.php
   ```
 * 重启php
 
