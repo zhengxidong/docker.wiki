@@ -38,7 +38,7 @@
     echo 'save xhprof data';
   });
   ```
-  * 利用PHP的自动加载功能,在执行代码前注入此文件,编辑`php.ini`
+* 利用PHP的自动加载功能,在执行代码前注入此文件,编辑`php.ini`
   ```
   auto_prepend_file = /usr/local/php/lib/php/xhprof_lib/xhprof.inc.php
   ```
