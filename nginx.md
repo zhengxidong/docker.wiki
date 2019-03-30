@@ -1,10 +1,10 @@
 ## 常用nginx命令
 
 ```
-/usr/local/nginx/sbin/nginx -s reload|reopen|stop|quit  #重新加载配置|重启|停止|退出 nginx
-/usr/local/nginx/sbin/nginx -t   #测试配置是否有语法错误
+nginx -s reload|reopen|stop|quit  #重新加载配置|重启|停止|退出 nginx
+nginx -t   #测试配置是否有语法错误
 
-/usr/local/nginx/sbin/nginx [-?hvVtq] [-s signal] [-c filename] [-p prefix] [-g directives]
+nginx [-?hvVtq] [-s signal] [-c filename] [-p prefix] [-g directives]
 
 -?,-h           : 打开帮助信息
 -v              : 显示版本信息并退出
